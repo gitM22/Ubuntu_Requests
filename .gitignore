@@ -1,0 +1,5 @@
+.venv/
+Fetched_Images/
+__pycache__/
+*.pyc
+
